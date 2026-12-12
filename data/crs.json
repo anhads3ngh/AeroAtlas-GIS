@@ -1,0 +1,8 @@
+{
+  "crs": "EPSG:32612",
+  "origin_m": [
+    500000,
+    2500000
+  ],
+  "note": "Synthetic local metre coordinates; arbitrary projected origin, not an actual airport."
+}
